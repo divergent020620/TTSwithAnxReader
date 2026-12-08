@@ -1,0 +1,35 @@
+{
+  "vivian_yujie": {
+    "speaker": "Vivian",
+    "instruct": "Speak in a deep, husky, breathy, and dominant mature female voice, close to the microphone. Medium pace with deliberate pauses for emphasis, rich resonance, confident and alluring.",
+    "language": "Chinese"
+  },
+  "vivian_low": {
+    "speaker": "Vivian",
+    "instruct": "Speak in a low-pitched, deep, dark, husky, breathy mature female voice, contralto range, chest resonance, minimal brightness, medium pace, close to the microphone, confident and alluring.",
+    "language": "Chinese"
+  },
+  "vivian_low2": {
+    "speaker": "Vivian",
+    "instruct": "Use a very low, dark, chesty contralto voice with light vocal fry, minimal brightness, medium-slow pace, breathy and dominant, close to the microphone.",
+    "language": "Chinese"
+  },
+  "vivian_sultry": {
+    "speaker": "Vivian",
+    "instruct": "Speak in a very low, dark, breathy, sultry and intimate mature female voice, close to the microphone. Slow, teasing pace with soft sighs and deliberate pauses, trembling breath, confident and seductive.",
+    "language": "Chinese"
+  },
+  "vivian": {
+    "speaker": "Vivian",
+    "language": "Chinese"
+  },
+  "serena": {
+    "speaker": "Serena",
+    "language": "Chinese"
+  },
+  "serena_wenrou": {
+    "speaker": "Serena",
+    "instruct": "用温柔知性的语气朗读，语速偏慢，尾音柔和，像在耳边讲故事。",
+    "language": "Chinese"
+  }
+}

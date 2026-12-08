@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+env/
+env_fast/
+
+# Models / generated audio / outputs
+models/
+output/
+logs/
+tmp/
+voices/*
+!voices/voices_custom.json
+!voices/voices_clone.json
+books/*
+!books/sample.txt
+
+# Audio / video
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.aac
+*.opus
+*.ogg
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+
+# Local recovery notes / secrets
+RECOVERY-CT.md
+*.log
+*.pid
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

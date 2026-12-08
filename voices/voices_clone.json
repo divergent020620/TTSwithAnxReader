@@ -1,0 +1,7 @@
+{
+  "my_voice": {
+    "ref_audio": "voices/clones/1_09_23_norm.wav",
+    "x_vector_only": true,
+    "language": "Chinese"
+  }
+}

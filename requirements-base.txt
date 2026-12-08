@@ -1,0 +1,15 @@
+# Base environment (official qwen-tts).
+# Install CUDA torch/torchaudio separately from the PyTorch cu126 index
+# (or the Aliyun/SJTU mirror wheels); see README.
+torch==2.9.1
+torchaudio==2.9.1
+qwen-tts==0.1.1
+transformers==4.57.3
+accelerate==1.12.0
+gradio
+librosa
+soundfile
+sox
+onnxruntime
+einops
+modelscope
